@@ -694,6 +694,30 @@ Description: NVIDIA container runtime library (development files)
  .
  This package contains the files required to compile programs with the library.
 
+Package: libnvidia-container-dev
+Architecture: arm64
+Version: 1.20.3-1
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: libnvidia-container
+Maintainer: NVIDIA CORPORATION <cudatools@nvidia.com>
+Installed-Size: 442
+Depends: libnvidia-container1 (= 1.20.3-1)
+Filename: ./libnvidia-container-dev_1.20.3-1_arm64.deb
+Size: 77980
+MD5sum: d8cd7cb0c4e35d2d82a939d3b2d9444a
+SHA1: 470fceaab099572817faf0d442d38a12f75e0e47
+SHA256: 1d1d49a9f2768ae4bd21724ccddf93e6caf2bf15654656abdc7de3393b797e7c
+SHA512: 7eeca12fd541d33b9e56b4cf79b1ba5f95ee4f2f69d36ab4ed04ae88c24ae74fae316ba8d73330c5216d9b3d8e687b10c7bbbc4aac7dcb74ee100b1b7ad3148d
+Homepage: https://github.com/NVIDIA/libnvidia-container
+Description: NVIDIA container runtime library (development files)
+ The nvidia-container library provides an interface to configure GNU/Linux
+ containers leveraging NVIDIA hardware. The implementation relies on several
+ kernel subsystems and is designed to be agnostic of the container runtime.
+ .
+ This package contains the files required to compile programs with the library.
+
 Package: libnvidia-container-tools
 Architecture: arm64
 Version: 1.14.0-1
@@ -1353,6 +1377,29 @@ MD5sum: 8c0ac2a84182fce6d009f286e7b9422c
 SHA1: cca36599a95f17c38026c8152585cf4ae49faa37
 SHA256: 2d6ab6c9b058a3afcf4bcba92dcf6fd6ed966bc21555ddd3e0a8ce8a8c22afbe
 SHA512: 25366c5faf29e3a592e16fcb8757141275ed0a455c82c6d194c4163ce27465bdaf5e043755c79dc9edae56045dcb0f13db7415ced11285fa7cd2ce909fcb9c2d
+Homepage: https://github.com/NVIDIA/libnvidia-container
+Description: NVIDIA container runtime library (command-line tools)
+ The nvidia-container library provides an interface to configure GNU/Linux
+ containers leveraging NVIDIA hardware. The implementation relies on several
+ kernel subsystems and is designed to be agnostic of the container runtime.
+ .
+ This package contains command-line tools that facilitate using the library.
+
+Package: libnvidia-container-tools
+Architecture: arm64
+Version: 1.20.3-1
+Priority: optional
+Section: utils
+Source: libnvidia-container
+Maintainer: NVIDIA CORPORATION <cudatools@nvidia.com>
+Installed-Size: 67
+Depends: libnvidia-container1 (= 1.20.3-1), libc6 (>= 2.17), libcap2 (>= 1:2.10)
+Filename: ./libnvidia-container-tools_1.20.3-1_arm64.deb
+Size: 18908
+MD5sum: 9299e25636ddef5bf599b460a4b55149
+SHA1: 32c43b94423e27f173662c85e10f739b22f71f21
+SHA256: f2a640d123558a892188b9a7fb324973a6814921bf0850f1775015843d0968c4
+SHA512: a328f29ee6299b00f4ca92b876b4ccb710af72f04b4e4ce1768a1ff102138ad6014f39b99f8fffd3db99069874dd2200ed7068d1211dcbc148a5f21d13d0c714
 Homepage: https://github.com/NVIDIA/libnvidia-container
 Description: NVIDIA container runtime library (command-line tools)
  The nvidia-container library provides an interface to configure GNU/Linux
@@ -2057,6 +2104,30 @@ Description: NVIDIA container runtime library (debugging symbols)
  .
  This package contains the debugging symbols for the library.
 
+Package: libnvidia-container1-dbg
+Architecture: arm64
+Version: 1.20.3-1
+Multi-Arch: same
+Priority: optional
+Section: debug
+Source: libnvidia-container
+Maintainer: NVIDIA CORPORATION <cudatools@nvidia.com>
+Installed-Size: 1195
+Depends: libnvidia-container1 (= 1.20.3-1)
+Filename: ./libnvidia-container1-dbg_1.20.3-1_arm64.deb
+Size: 236464
+MD5sum: 19fdc9653311240484500702c1d6a6e6
+SHA1: ff346f8ea7dc29fadaf7094e1972cff3d3a4e01c
+SHA256: 0dcb61b6ce6350311540ad53cbbf2f72aec70add0fbccfaa509526dc85530268
+SHA512: 5df476cdb2fd31f9582f68abd7981549818c3dfbceafb3b05c12c1883b3dba2c6fc1594296daaaf627e280ae89aae7bc677f02b84e081c9a25c7ff3b3d39bc6e
+Homepage: https://github.com/NVIDIA/libnvidia-container
+Description: NVIDIA container runtime library (debugging symbols)
+ The nvidia-container library provides an interface to configure GNU/Linux
+ containers leveraging NVIDIA hardware. The implementation relies on several
+ kernel subsystems and is designed to be agnostic of the container runtime.
+ .
+ This package contains the debugging symbols for the library.
+
 Package: libnvidia-container1
 Architecture: arm64
 Version: 1.14.0-1
@@ -2753,6 +2824,30 @@ Description: NVIDIA container runtime library
  .
  This package requires the NVIDIA driver (>= 340.29) to be installed separately.
 
+Package: libnvidia-container1
+Architecture: arm64
+Version: 1.20.3-1
+Multi-Arch: same
+Priority: optional
+Section: libs
+Source: libnvidia-container
+Maintainer: NVIDIA CORPORATION <cudatools@nvidia.com>
+Installed-Size: 3602
+Depends: libc6 (>= 2.27), libcap2 (>= 1:2.10), libseccomp2 (>= 0.0.0~20120605)
+Filename: ./libnvidia-container1_1.20.3-1_arm64.deb
+Size: 1056780
+MD5sum: 47885bb93761fd6c45befc8f5d1f2d2f
+SHA1: 653e6c5581bef0d9139c1c8ca8f89d0e21385ecb
+SHA256: da3ab6efa7e7e5cccb3277b37c0495ad56386b1da9ea2a4bd184d46f3b2c0db6
+SHA512: 06dd7533ba9e748759e7fd8730133c63016f459394d7529cb304a7ff0c7aa9f7f39a008977aab5db3085157cbbaa2959c3c1f2046da5c0b4a146c0682767e35c
+Homepage: https://github.com/NVIDIA/libnvidia-container
+Description: NVIDIA container runtime library
+ The nvidia-container library provides an interface to configure GNU/Linux
+ containers leveraging NVIDIA hardware. The implementation relies on several
+ kernel subsystems and is designed to be agnostic of the container runtime.
+ .
+ This package requires the NVIDIA driver (>= 340.29) to be installed separately.
+
 Package: nvidia-container-runtime
 Architecture: all
 Version: 3.14.0-1
@@ -3352,6 +3447,26 @@ Homepage: https://github.com/NVIDIA/nvidia-container-toolkit
 Description: NVIDIA Container Toolkit Base
  Provides tools such as the NVIDIA Container Runtime and NVIDIA Container Toolkit CLI to enable GPU support in containers.
 
+Package: nvidia-container-toolkit-base
+Architecture: arm64
+Version: 1.20.3-1
+Priority: optional
+Section: utils
+Source: nvidia-container-toolkit
+Maintainer: NVIDIA CORPORATION <cudatools@nvidia.com>
+Installed-Size: 26122
+Breaks: nvidia-container-runtime (<= 3.5.0-1), nvidia-container-runtime-hook, nvidia-container-toolkit (<= 1.10.0-1)
+Replaces: nvidia-container-runtime (<= 3.5.0-1), nvidia-container-runtime-hook
+Filename: ./nvidia-container-toolkit-base_1.20.3-1_arm64.deb
+Size: 5208620
+MD5sum: 1fb908784a57a8a7f46d340aeffc180e
+SHA1: fee74b35e543261e6c954d97e763696cbde9c52d
+SHA256: 537aff8d4197fbc81676697711196b6caacfe7463f111a2f87dd18caf9eae762
+SHA512: 2f1afe9d2bc6f86c0cca507912e6bd192bcf4aaa272b028d2349be339683e070f8960588d3dfbb4ba6ccc2347c5b43d9f025ca036a5229885f7e4b9715d05d27
+Homepage: https://github.com/NVIDIA/nvidia-container-toolkit
+Description: NVIDIA Container Toolkit Base
+ Provides tools such as the NVIDIA Container Runtime and NVIDIA Container Toolkit CLI to enable GPU support in containers.
+
 Package: nvidia-container-toolkit
 Architecture: arm64
 Version: 1.14.0-1
@@ -3928,6 +4043,26 @@ MD5sum: 69f443d4fa714a6befec28e03563d386
 SHA1: 5ddc9d31c8926c9db0326e0763e8c8005669a79a
 SHA256: ca587d1b1a37540cf2ce395feac0e5c87b9c0c9c92dfa2ceaacc11eda11e7f52
 SHA512: 2ad01499838d334231d5aecf9c828d3e17407fa43a9dbfcf70d84258521f5ce279e25e9ef59276c026400f6facef1d802de7b9a8a5d8cb4f62dc8c275de0a0cb
+Homepage: https://github.com/NVIDIA/nvidia-container-toolkit
+Description: NVIDIA Container toolkit
+ Provides tools and utilities to enable GPU support in containers.
+
+Package: nvidia-container-toolkit
+Architecture: arm64
+Version: 1.20.3-1
+Priority: optional
+Section: utils
+Maintainer: NVIDIA CORPORATION <cudatools@nvidia.com>
+Installed-Size: 4929
+Depends: nvidia-container-toolkit-base (= 1.20.3-1), libnvidia-container-tools (= 1.20.3-1)
+Breaks: nvidia-container-runtime (<= 3.5.0-1), nvidia-container-runtime-hook
+Replaces: nvidia-container-runtime (<= 3.5.0-1), nvidia-container-runtime-hook
+Filename: ./nvidia-container-toolkit_1.20.3-1_arm64.deb
+Size: 1317148
+MD5sum: 59bcd90448bf2521db8661f4f8184601
+SHA1: 4d8ff6b5922bfae8647b84589a55bf09c525a04d
+SHA256: 0ff50329c0af01f1096fbbfb2dd5c4781f7eb1766b61374f9865d30397a08741
+SHA512: 60598600cf128e164e186359f4d2e82e701f988db15336244084c4d08d7e86afb044c8d91e4c945a39ea071fea2baa6a625c31bae3fa76604f3f48c0d24acec3
 Homepage: https://github.com/NVIDIA/nvidia-container-toolkit
 Description: NVIDIA Container toolkit
  Provides tools and utilities to enable GPU support in containers.
